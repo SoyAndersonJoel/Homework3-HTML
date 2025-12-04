@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi primera web</title>
+</head>
+<body>
+    <header>
+        <h1>👩‍💻Bienvenido a mi sitio web</h1>
+        <nav>
+            <a href="#quien-soy">😊Quien soy </a>
+            <a href="#mis-habilidades"> 📚Mis Habilidades </a>
+            <a href="#contactame"> 📱Contactame </a>
+            <a href="#datos-curiosos"> 😄Datos Curiosos sobre mi</a>
+            <a href="#redes-sociales"> 🌐Redes Sociales </a>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <section>
+            <article id="quien-soy">
+                <h2>¿Quién soy?</h2>
+                <h4>Mi nombre es Andesron Vilatuña</h4>
+                <p>Soy un estudiante del Bootcamp de desarrollo Full stack de Henry</p>
+                <figure>
+                    <img src="./assets/image.png" alt="Mi imagen">
+                    <figcaption>Esta es una imagen mia tomada en el 2024</figcaption>
+                </figure>
+            </article>
+            <hr>
+            <article id ="mis-habilidades">
+                <h2>Mis Habilidades</h2>
+                <table border="1">
+                    <tr>
+                        <th>Habilidad</th>
+                        <th>Nivel</th>
+                        <th>Experiencia</th>
+                        <th>Proyectos</th>
+                        <th>Certificación</th>
+                    </tr>
+                    <tr>
+                        <th>HTML</td>
+                        <td>Intermedio</td>
+                        <td>6 meses</td>
+                        <td>3</td>
+                        <td>Henry Bootcamp</td>
+                    </tr>
+                    <tr>
+                        <th>CSS</td>
+                        <td>Básico</td>
+                        <td>4 meses</td>
+                        <td>2</td>
+                        <td>En proceso</td>
+                    </tr>
+                    <tr>
+                        <th>JavaScript</td>
+                        <td>Principiante</td>
+                        <td>2 meses</td>
+                        <td>1</td>
+                        <td>Estudiando</td>
+                    </tr>
+                    <tr>
+                        <th>Git</td>
+                        <td>Básico</td>
+                        <td>3 meses</td>
+                        <td>4</td>
+                        <td>GitHub</td>
+                    </tr>
+                </table>
+            </article>
+            <hr>
+            <article id="contactame">
+                <h2>Contactame</h2>
+                <form action="#" method="post">
+                    <div>
+                        <label for="name">Nombre:</label>
+                        <input type="text" id="name" name="name" placeholder="Ingresa tu nombre:" required>
+                    </div>
+                    <div>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" placeholder="Ingresa tu email:" required>
+                    
+                        <label for="edad">Edad:</label>
+                        <input type="number" id="edad" name="edad" placeholder="Ingresa tu edad:" min="15" required>    
+                    </div>
+                    <div>
+                        <label for="mensaje">Mensaje:</label>
+                        <br>
+                        <textarea name="mensaje" id="mensaje" cols="30" rows="10" placeholder="Dejame tu mensaje" required></textarea>
+                    </div>
+                    <div>
+                        <button type="reset">Cancelar</button>
+                        <button type="submit">Enviar</button>
+                    </div>
+                </form>  
+            </article>
+        </section>
+        <hr>
+        <aside id ="datos-curiosos">
+            <h3>Datos Curiosos sobre mi</h3>
+            <ol>
+                <li>🎵 Me gusta escuchar música mientras programo</li>
+                <li>☕ No puedo vivir sin café</li>
+                <li>🎮 Fan de los videojuegos </li>
+                <li>💻 Me encanta la programación</li>
+                <li>🌍 Sueño con viajar por el mundo</li>
+            </ol>
+        </aside>
+    </main>
+    <hr>
+    <footer id="redes-sociales">
+        <h5>Redes Sociales</h5>
+        <ul>
+            <li><a href="https://www.facebook.com" target="_blank">Facebook</a></li>
+            <li><a href="https://www.twitter.com" target="_blank">Twitter</a></li>
+            <li><a href="https://www.instagram.com" target="_blank">Instagram</a></li>
+        </ul>
+        <p>@Anderson Vilatuña 2025. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
